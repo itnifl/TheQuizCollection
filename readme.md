@@ -30,6 +30,8 @@ All quizzes are open. Links go to **QuizMachine** unless they are marked **Flexi
 | [TDT4250 Model-Driven Software Engineering](quizzes/tdt4250-model-driven-engineering.md) | 7 | MDE, software product lines, variability, DSLs, MOF/MDA, EMF |
 | [TDT4259 Applied Data Science](quizzes/tdt4259-applied-data-science.md) | 2 | CRISP-DM, feature engineering, machine learning algorithms, evaluation |
 | [C# and ASP.NET Core Web API](quizzes/csharp-web-api.md) | 5 | C# language features, records, async, LINQ, Web API, REST |
+| [Python Crash Course for Programmers](quizzes/python-crash-course.md) | 1 | Types, indentation, loops, lists, comprehensions, dictionaries, functions, strings, exceptions, classes |
+| [Driven Development Practices](quizzes/driven-development-practices.md) | 1 | TDD, BDD, ATDD, DDD, FDD, MDD |
 
 ## Topics covered
 
@@ -148,6 +150,14 @@ All quizzes are open. Links go to **QuizMachine** unless they are marked **Flexi
 [![All-Pairs Testing](https://img.shields.io/badge/All--Pairs%20Testing-00695C?style=for-the-badge&logoColor=white)](https://en.wikipedia.org/wiki/All-pairs_testing)
 [![Refactoring](https://img.shields.io/badge/Refactoring-5E35B1?style=for-the-badge&logoColor=white)](https://en.wikipedia.org/wiki/Code_refactoring)
 [![Code Smells](https://img.shields.io/badge/Code%20Smells-6D4C41?style=for-the-badge&logoColor=white)](https://en.wikipedia.org/wiki/Code_smell)
+
+**Development practices**
+
+[![TDD](https://img.shields.io/badge/TDD-25A162?style=for-the-badge&logoColor=white)](https://en.wikipedia.org/wiki/Test-driven_development)
+[![BDD](https://img.shields.io/badge/BDD-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)](https://en.wikipedia.org/wiki/Behavior-driven_development)
+[![ATDD](https://img.shields.io/badge/ATDD-00897B?style=for-the-badge&logoColor=white)](https://en.wikipedia.org/wiki/Acceptance_test-driven_development)
+[![DDD](https://img.shields.io/badge/DDD-5E35B1?style=for-the-badge&logoColor=white)](https://en.wikipedia.org/wiki/Domain-driven_design)
+[![FDD](https://img.shields.io/badge/FDD-EF6C00?style=for-the-badge&logoColor=white)](https://en.wikipedia.org/wiki/Feature-driven_development)
 
 **Software architecture**
 
