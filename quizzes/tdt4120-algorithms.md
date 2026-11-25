@@ -25,10 +25,17 @@
 
 ## Contents
 
+- [Random questions](#random-questions) – dynamic test with questions from the course
 - [Lecture quizzes](#lecture-quizzes) – one short quiz per lecture
 - [Exam quizzes](#exam-quizzes)
 - [Practice quizzes](#practice-quizzes) – 16 broader quizzes, each mapped to the lectures it covers
 - [Resources](#resources)
+
+## Random questions
+
+- 📝 [TDT4120 – Random Questions from the Course (Dynamic Test)](https://dev-quizmachine.itautomasjon.no/Quiz/Take/tdt4120-random-questions-from-the-course-dynamic-test)
+
+[↑ Back to top](#tdt4120-algorithms-and-data-structures)
 
 ## Lecture quizzes
 

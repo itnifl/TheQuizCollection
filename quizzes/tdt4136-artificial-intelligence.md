@@ -11,6 +11,10 @@
 
 ## Quizzes
 
+### Random questions
+
+- 📝 [TDT4136 – Random Questions from the Course (Dynamic Test)](https://dev-quizmachine.itautomasjon.no/Quiz/Take/tdt4136-random-questions-from-the-course-dynamic-test)
+
 ### Assignment quizzes
 
 - 📝 [Assignment 1 Learning – Part 1](https://dev-quizmachine.itautomasjon.no/Quiz/Take/tdt4136assignment1learningpart1) – setup and uninformed search (BFS, DFS, UCS)
