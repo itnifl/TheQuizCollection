@@ -61,6 +61,8 @@ Short quizzes tied directly to each lecture.
 - 📝 [Lecture 11 – All-Pairs Shortest Paths (Introduction)](https://dev-quizmachine.itautomasjon.no/Quiz/Take/tdt4120lesson11shortestwayfrommanytomanyintroduction)
 - 📝 [Lecture 11 – All-Pairs Shortest Paths](https://dev-quizmachine.itautomasjon.no/Quiz/Take/tdt4120lesson11shortestwayfrommanytomany)
 - 📝 [Lecture 12 – Maximum Flow](https://dev-quizmachine.itautomasjon.no/Quiz/Take/tdt4120lesson12maximumflow)
+- 📝 [Lecture 13 – NP-Completeness (Introduction)](https://dev-quizmachine.itautomasjon.no/Quiz/Take/tdt4120lesson13npcompletenessintroduction)
+- 📝 [Lecture 13 – NP-Completeness](https://dev-quizmachine.itautomasjon.no/Quiz/Take/tdt4120lesson13npcompleteness)
 
 [↑ Back to top](#tdt4120-algorithms-and-data-structures)
 

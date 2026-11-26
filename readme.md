@@ -19,7 +19,7 @@ All quizzes are open. Links go to **QuizMachine** unless they are marked **Flexi
 | Course | Quizzes | Topics |
 |---|---:|---|
 | [TDT4100 Java Programming](quizzes/tdt4100-java.md) | 1 | OOP, interfaces, inheritance, design patterns, streams and lambdas |
-| [TDT4120 Algorithms and Data Structures](quizzes/tdt4120-algorithms.md) | 85 | Sorting, trees, dynamic programming, greedy algorithms, graphs, shortest paths, flow, NP |
+| [TDT4120 Algorithms and Data Structures](quizzes/tdt4120-algorithms.md) | 87 | Sorting, trees, dynamic programming, greedy algorithms, graphs, shortest paths, flow, NP |
 | [TDT4136 Introduction to Artificial Intelligence](quizzes/tdt4136-artificial-intelligence.md) | 48 | Search, A*, constraint satisfaction, logic, adversarial search |
 | [TDT4145 Data Modelling, Databases and Database Management Systems](quizzes/tdt4145-databases.md) | 20 | Data modelling, relational databases, SQL, normalization, indexing, transactions |
 | [TDT4175 Information Systems](quizzes/tdt4175-information-systems.md) | 13 | IS types, ERP, BPMN, SEQUAL, knowledge management, exam cases |
