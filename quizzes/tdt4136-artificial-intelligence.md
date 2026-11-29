@@ -48,6 +48,7 @@
 
 - 📝 [TDT4136 – 2025 Exam, Part 1 of 2](https://dev-quizmachine.itautomasjon.no/Quiz/Take/tdt4136exam2025part1of2)
 - 📝 [TDT4136 – 2025 Exam, Part 2 of 2](https://dev-quizmachine.itautomasjon.no/Quiz/Take/tdt4136exam2025part2of2)
+- 📝 [TDT4136 – 2025 Exam, Resolution Refutation](https://dev-quizmachine.itautomasjon.no/Quiz/Take/tdt4136exam2025resolutionrefutation)
 - 📝 [TDT4136 – 2024 Exam, Part 1 of 2](https://dev-quizmachine.itautomasjon.no/Quiz/Take/tdt4136exam2024part1of2)
 - 📝 [TDT4136 – 2024 Exam, Part 2 of 2](https://dev-quizmachine.itautomasjon.no/Quiz/Take/tdt4136exam2024part2of2)
 - 📝 [TDT4136 – 2023 Exam, Part 1 of 2](https://dev-quizmachine.itautomasjon.no/Quiz/Take/tdt4136exam2023part1of2)
