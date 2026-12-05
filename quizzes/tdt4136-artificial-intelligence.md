@@ -14,6 +14,7 @@
 ### Random questions
 
 - 📝 [TDT4136 – Random Questions from the Course (Dynamic Test)](https://dev-quizmachine.itautomasjon.no/Quiz/Take/tdt4136-random-questions-from-the-course-dynamic-test)
+- 📝 [TDT4136 – Random Questions from the Course (Adaptive Test)](https://dev-quizmachine.itautomasjon.no/Quiz/Take/tdt4136randomquestionsfromthecourseadaptivetest)
 
 ### Assignment quizzes
 
